@@ -25,12 +25,12 @@
   // Unity 6.7 + JSPI de Chrome: los toques fallan con "trying to suspend". Sin JSPI, Unity usa su modo compatible.
   try { delete WebAssembly.promising; delete WebAssembly.Suspending; } catch (e) {}
 </script>
-<script src="Build/1d832f9c2444c3f21e00be7c41dbae08.loader.js"></script>
+<script src="Build/1fab0c322cddf06298db85bdc3ff512b.loader.js"></script>
 <script>
   var lienzo = document.getElementById('lienzo'), barra = document.querySelector('#barra i'), txt = document.getElementById('txt');
   var movil = /Android|iPhone|iPad|Mobi/i.test(navigator.userAgent);
   createUnityInstance(lienzo, {
-    arguments: [], dataUrl: "Build/6d2a8d8e6b2a9d6e6eec9a6938b46e24.data.unityweb", frameworkUrl: "Build/a3009a3870468bbb503a7e1f07ade550.framework.js.unityweb", codeUrl: "Build/9ebce5cadd0dbb816cdf82057b18d61d.wasm.unityweb",
+    arguments: [], dataUrl: "Build/a451c00e29ca5c916487ba4a60ad8455.data.unityweb", frameworkUrl: "Build/a3009a3870468bbb503a7e1f07ade550.framework.js.unityweb", codeUrl: "Build/a946a884238fb6aa9c8f5452769d655c.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets", companyName: "DefaultCompany", productName: "HOOKED!", productVersion: "0.1.0",
     matchWebGLToCanvasSize: true, autoSyncPersistentDataPath: true, devicePixelRatio: Math.min(window.devicePixelRatio || 1, movil ? 2 : 2)
   }, function (p) { barra.style.width = Math.max(4, p * 100) + '%'; }).then(function () {
