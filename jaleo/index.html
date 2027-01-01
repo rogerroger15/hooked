@@ -17,21 +17,21 @@ html,body{margin:0;height:100%;overflow:hidden;background:#8fd8ff;touch-action:n
 <body>
 <canvas id="unity-canvas" tabindex="-1"></canvas>
 <div id="carga"><b>Jaleo</b><div id="barra"><i></i></div><span id="txt">Cargando…</span></div>
-<script src="Build/WebJaleo.loader.js?v=1798843897"></script>
+<script src="Build/WebJaleo.loader.js?v=1798846545"></script>
 <script>
 // El gestor táctil de Unity falla con las "promesas" nativas de WebAssembly de algunos navegadores; sin ellas usa su modo clásico.
 try { delete WebAssembly.promising; delete WebAssembly.Suspending; } catch (e) {}
 document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
 createUnityInstance(document.querySelector('#unity-canvas'), {
   arguments: [],
-  dataUrl: "Build/WebJaleo.data.unityweb?v=1798843897",
-  frameworkUrl: "Build/WebJaleo.framework.js.unityweb?v=1798843897",
-  codeUrl: "Build/WebJaleo.wasm.unityweb?v=1798843897",
+  dataUrl: "Build/WebJaleo.data.unityweb?v=1798846545",
+  frameworkUrl: "Build/WebJaleo.framework.js.unityweb?v=1798846545",
+  codeUrl: "Build/WebJaleo.wasm.unityweb?v=1798846545",
   streamingAssetsUrl: "StreamingAssets",
   companyName: "Roger",
   productName: "Jaleo",
   productVersion: "0.1.0",
-  devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
+  devicePixelRatio: Math.min(window.devicePixelRatio || 1, 1.75)
 }, function (p) { document.querySelector('#barra i').style.width = Math.round(p * 100) + '%'; })
 .then(function () { document.getElementById('carga').remove(); })
 .catch(function (m) { document.getElementById('txt').textContent = 'No se ha podido cargar: ' + m; });
